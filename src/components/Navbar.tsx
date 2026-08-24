@@ -15,7 +15,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEmailSettings }) => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
 
-      const sections = ['home', 'about', 'services', 'why-choose-me', 'skills', 'portfolio', 'testimonials', 'contact'];
+      const sections = ['home', 'about', 'services', 'why-choose-me', 'portfolio', 'testimonials', 'contact'];
       const scrollPosition = window.scrollY + 120;
 
       for (const section of sections) {
@@ -40,7 +40,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEmailSettings }) => {
     { name: 'About', href: '#about' },
     { name: 'Services', href: '#services' },
     { name: 'Why Choose Me', href: '#why-choose-me' },
-    { name: 'Skills', href: '#skills' },
     { name: 'Portfolio', href: '#portfolio' },
     { name: 'Testimonials', href: '#testimonials' },
     { name: 'Contact', href: '#contact' },
